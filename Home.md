@@ -12,6 +12,7 @@ Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP). It began with
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the floor and ceiling counties, the counties narrowed out of the fit, and the over-ballot check
 5. [Graphs](Graphs): ΔG by population, the locked-formula scatter, slope chart, ΔS and ΔP components, forward fit, residuals and the over-ballot check
 6. [Arizona County PDF Information](Arizona-County-PDF-Information): the 15-county PDF table (registration, votes and ballots, 2022 vs 2026\*) and what each column means
+7. [Resources](Resources): the ten-county graphics and the Guarantee Clause graphics
 
 ## Statewide at a glance
 
@@ -40,6 +41,10 @@ Candidates: 2022 Katie Hobbs (D) and Kari Lake (R), plus write-ins. 2026\* Katie
 ## County PDF
 
 The [Arizona County PDF Information](Arizona-County-PDF-Information) page describes the 15-county PDF and links the download: **[Arizona_15_County_Democratic_Registration_and_Vote_Change.pdf](https://raw.githubusercontent.com/mbenson8989/Arizona-Election-Analysis/main/Arizona_15_County_Democratic_Registration_and_Vote_Change.pdf)**.
+
+## Resources
+
+The [Resources](Resources) page has graphics for the ten Arizona counties where active Democratic registration fell while Democratic governor votes rose, plus the Guarantee Clause graphics. 2026 figures are unofficial.
 
 ---
 **Related:** [Bottom-Up Reverse Math](Reverse-Math) · [Locked Arizona Formula](Locked-Arizona-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [Graphs](Graphs) · [Arizona County PDF Information](Arizona-County-PDF-Information) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
